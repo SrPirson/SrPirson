@@ -8,7 +8,7 @@
   </style>
   <rect x=".5" y=".5" width="839" height="189" rx="10" fill="#ffffff" stroke="#d0d7de"/>
   <text x="20" y="30" style="font-weight:600">Lighthouse · <tspan style="font-family: Consolas, 'JetBrains Mono', 'DejaVu Sans Mono', monospace;">pirson.dev</tspan></text>
-  <text x="820" y="30" text-anchor="end" class="dim">desktop · Actualizado 2026-11-23</text>
+  <text x="820" y="30" text-anchor="end" class="dim">desktop · Actualizado 2026-11-30</text>
     <g transform="translate(135,96)">
       <circle r="36" fill="#0cce6b" fill-opacity=".12"/>
       <circle r="36" fill="none" stroke="#0cce6b" stroke-opacity=".2" stroke-width="7"/>
