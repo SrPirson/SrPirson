@@ -14,7 +14,7 @@ Desarrollador frontend en **BNT Business Telecom**, donde construyo interfaces e
 
 ## `<Experiencia />`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-es-dark.svg"/><img src="assets/experience-es-light.svg" width="100%" alt="git log de mi carrera: Desarrollador Frontend en BNT Business Telecom (jun 2026 a la actualidad), Desarrollador Full Stack en Fundación Esplai Talent IT (sep a dic 2025), prácticas de Desarrollador Web en Internet Sin Riesgos (mar a jun 2025), Grado DAW en MEDAC (2023 a 2025) y SMR en IES Belén (2018)."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-es-dark.svg"/><img src="assets/experience-es-light.svg" width="100%" alt="git log de mi carrera: Desarrollador Frontend en BNT Business Telecom (jun 2026 a la actualidad), Desarrollador Full Stack en Fundación Esplai Talent IT (sep a dic 2025), prácticas de Desarrollador Web en Órbyta Digital (mar a jun 2025), Grado DAW en MEDAC (2023 a 2025) y SMR en IES Belén (2018)."/></picture>
 
 <details>
 <summary><b>Detalles</b></summary>
@@ -29,7 +29,7 @@ Desarrollador frontend en **BNT Business Telecom**, donde construyo interfaces e
 - SPAs en React y TypeScript con Tailwind CSS sobre APIs REST con Spring Boot, Spring Data JPA, Spring Security y JWT.
 - Diseño de bases de datos MySQL, documentación con Swagger, tests con JUnit y despliegue con Docker.
 
-**Desarrollador Web · Internet Sin Riesgos**
+**Desarrollador Web · Órbyta Digital**
 - Webs y tiendas online con WordPress y WooCommerce: personalización de temas responsive con HTML, CSS y PHP.
 - Optimización SEO on-page, rendimiento y usabilidad.
 
@@ -48,7 +48,7 @@ Desarrollador frontend en **BNT Business Telecom**, donde construyo interfaces e
 
 ## `<Trayectoria />`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/network-es-dark.svg"/><img src="assets/network-es-light.svg" width="100%" alt="Mi trayectoria como el panel Network de DevTools: Grado DAW, prácticas en Internet Sin Riesgos, Instagram Unfollowers, SocialiCar, Fundación Esplai, portfolio, hackathon NexeCare, BNT Business Telecom, Box Box y cabina. La siguiente petición, siguiente-reto.tsx, sigue pendiente."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/network-es-dark.svg"/><img src="assets/network-es-light.svg" width="100%" alt="Mi trayectoria como el panel Network de DevTools: Grado DAW, prácticas en Órbyta Digital, Instagram Unfollowers, SocialiCar, Fundación Esplai, portfolio, hackathon NexeCare, BNT Business Telecom, Box Box y cabina. La siguiente petición, siguiente-reto.tsx, sigue pendiente."/></picture>
 
 ## `<Lighthouse />`
 

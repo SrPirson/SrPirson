@@ -39,7 +39,7 @@ const NET = {
 // [name en, name es, type, start YYYY-MM, end YYYY-MM | null = today]
 const ROWS = [
   ["daw-degree", "grado-daw", "edu", "2023-09", "2025-06"],
-  ["internet-sin-riesgos", "internet-sin-riesgos", "intern", "2025-03", "2025-06"],
+  ["orbyta-digital", "orbyta-digital", "intern", "2025-03", "2025-06"],
   ["unfollowers-ig.ts", "unfollowers-ig.ts", "proj", "2025-03", "2026-08"],
   ["tfg-socialicar.php", "tfg-socialicar.php", "proj", "2025-05", "2025-06"],
   ["esplai-talent-it", "esplai-talent-it", "train", "2025-09", "2025-12"],
@@ -212,7 +212,7 @@ const LOG = [
     meta: { en: "Jun 2026 – present · Málaga, hybrid · React · IoT SaaS (vDesk, HELIoT)", es: "jun 2026 – actualidad · Málaga, híbrido · React · SaaS IoT (vDesk, HELIoT)" } },
   { scope: "feat(training)", en: "Full Stack Developer @ Fundación Esplai, Talent IT", es: "Desarrollador Full Stack @ Fundación Esplai, Talent IT",
     meta: { en: "Sep – Dec 2025 · Spring Boot · React · TypeScript · MySQL · Docker", es: "sep – dic 2025 · Spring Boot · React · TypeScript · MySQL · Docker" } },
-  { scope: "feat(internship)", en: "Web Developer @ Internet Sin Riesgos", es: "Desarrollador Web @ Internet Sin Riesgos",
+  { scope: "feat(internship)", en: "Web Developer @ Órbyta Digital", es: "Desarrollador Web @ Órbyta Digital",
     meta: { en: "Mar – Jun 2025 · remote · WordPress · WooCommerce · on-page SEO", es: "mar – jun 2025 · en remoto · WordPress · WooCommerce · SEO on-page" } },
   { scope: "build(degree)", en: "Higher Technician in Web App Development (DAW) @ MEDAC", es: "Técnico Superior en Desarrollo de Aplicaciones Web @ MEDAC",
     meta: { en: "2023 – 2025", es: "2023 – 2025" } },

@@ -27,7 +27,7 @@
     <text x="214" y="79" class="">200</text>
     <text x="304" y="79" class="dim">estudios</text><rect class="bar" x="420.0" y="70" width="189.4" height="10" rx="2" fill="#8b5cf6" style="animation-delay:0s"/>
     <rect x="0" y="88" width="840" height="26" fill="#161b22"/>
-    <text x="16" y="105" class="mono">internet-sin-riesgos</text>
+    <text x="16" y="105" class="mono">orbyta-digital</text>
     <text x="214" y="105" class="">200</text>
     <text x="304" y="105" class="dim">prácticas</text><rect class="bar" x="575.0" y="96" width="34.4" height="10" rx="2" fill="#14b8a6" style="animation-delay:0.15s"/>
     <rect x="0" y="114" width="840" height="26" fill="#0d1117"/>
@@ -70,8 +70,8 @@
     <line x1="557.7" y1="36" x2="557.7" y2="350" stroke="#30363d"/><text x="561.7" y="54" class="dim">2025</text>
     <line x1="661.0" y1="36" x2="661.0" y2="350" stroke="#30363d"/><text x="665" y="54" class="dim">2026</text>
     <line x1="764.3" y1="36" x2="764.3" y2="350" stroke="#30363d"/><text x="768.3" y="54" class="dim">2027</text>
-    <line x1="761.6" y1="36" x2="761.6" y2="350" stroke="#ef4444" stroke-width="1.5"/>
-    <text x="757.6" y="344" text-anchor="end" style="fill:#ef4444; font-size:11px">hoy</text>
+    <line x1="763.5" y1="36" x2="763.5" y2="350" stroke="#ef4444" stroke-width="1.5"/>
+    <text x="759.5" y="344" text-anchor="end" style="fill:#ef4444; font-size:11px">hoy</text>
     <line x1="0" y1="62" x2="840" y2="62" stroke="#30363d"/>
     <line x1="0" y1="350" x2="840" y2="350" stroke="#30363d"/>
     <rect y="350" width="840" height="30" fill="#161b22"/>

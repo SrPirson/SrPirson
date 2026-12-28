@@ -14,7 +14,7 @@ Frontend developer at **BNT Business Telecom**, building React interfaces for te
 
 ## `<Experience />`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-en-dark.svg"/><img src="assets/experience-en-light.svg" width="100%" alt="git log of my career: Frontend Developer at BNT Business Telecom (Jun 2026 to present), Full Stack Developer at Fundación Esplai Talent IT (Sep to Dec 2025), Web Developer intern at Internet Sin Riesgos (Mar to Jun 2025), DAW degree at MEDAC (2023 to 2025) and SMR at IES Belén (2018)."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/experience-en-dark.svg"/><img src="assets/experience-en-light.svg" width="100%" alt="git log of my career: Frontend Developer at BNT Business Telecom (Jun 2026 to present), Full Stack Developer at Fundación Esplai Talent IT (Sep to Dec 2025), Web Developer intern at Órbyta Digital (Mar to Jun 2025), DAW degree at MEDAC (2023 to 2025) and SMR at IES Belén (2018)."/></picture>
 
 <details>
 <summary><b>Details</b></summary>
@@ -29,7 +29,7 @@ Frontend developer at **BNT Business Telecom**, building React interfaces for te
 - React + TypeScript SPAs with Tailwind CSS on REST APIs built with Spring Boot, Spring Data JPA, Spring Security and JWT.
 - MySQL database design, Swagger docs, JUnit tests and Docker deployment.
 
-**Web Developer · Internet Sin Riesgos**
+**Web Developer · Órbyta Digital**
 - WordPress and WooCommerce sites and stores: responsive theme customization in HTML, CSS and PHP.
 - On-page SEO, performance and usability improvements.
 
@@ -48,7 +48,7 @@ Frontend developer at **BNT Business Telecom**, building React interfaces for te
 
 ## `<Journey />`
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/network-en-dark.svg"/><img src="assets/network-en-light.svg" width="100%" alt="My journey as a DevTools Network panel: DAW degree, internship at Internet Sin Riesgos, Instagram Unfollowers, SocialiCar, Fundación Esplai, portfolio, NexeCare hackathon, BNT Business Telecom, Box Box and cabina. The next request, next-challenge.tsx, is still pending."/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/network-en-dark.svg"/><img src="assets/network-en-light.svg" width="100%" alt="My journey as a DevTools Network panel: DAW degree, internship at Órbyta Digital, Instagram Unfollowers, SocialiCar, Fundación Esplai, portfolio, NexeCare hackathon, BNT Business Telecom, Box Box and cabina. The next request, next-challenge.tsx, is still pending."/></picture>
 
 ## `<Lighthouse />`
 
